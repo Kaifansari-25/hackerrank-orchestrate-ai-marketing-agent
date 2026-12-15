@@ -1,0 +1,34 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+!code/.env.example
+*.key
+*.pem
+credentials.json
+
+# Python environments and caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Datasets, generated outputs, local caches, transcripts, and submission archives
+data/
+dataset/
+output.csv
+log.txt
+*.zip
+code/cache/
+code/traces/
+code/evaluation/eval_traces/
+submission-stage/
+agent-trace/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
